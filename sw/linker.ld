@@ -1,0 +1,1 @@
+/* Placeholder linker script */
